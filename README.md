@@ -84,6 +84,6 @@ password (called a 'brute force attack') at one billion attempts per second have
 * Open an Issue if you encounter bugs or have feature ideas.
 * Create a Pull Request if you'd like to improve something.
 
-📜 License & Copyright
------------------------
-This open source project is licensed under the CC0 license. All trademarks are the property of their respective owners.
+📜 License
+----------
+This open source project is licensed under the CC0 license.
