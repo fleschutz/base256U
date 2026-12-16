@@ -85,5 +85,5 @@ password (called a 'brute force attack') at one billion attempts per second have
 * Create a Pull Request if you'd like to improve something.
 
 📜 License
-----------
-This open source project is licensed under the CC0 license.
+-----------
+*base256U* is released under the MIT License. [LICENSE](https://github.com/fleschutz/base256U/LICENSE) carries the full text.
