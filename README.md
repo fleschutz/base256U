@@ -86,4 +86,4 @@ password (called a 'brute force attack') at one billion attempts per second have
 
 📜 License
 -----------
-*base256U* is released under the MIT License. [LICENSE](https://github.com/fleschutz/base256U/blob/main/LICENSE) carries the full text.
+*base256U* is Free and Open Source under the permissive [MIT License](https://github.com/fleschutz/base256U/blob/main/LICENSE).
